@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORTHCLARE</title>
+    <style>
+        .box{
+            width: 100%;
+            height: 1000px;
+            background-color: beige;
+            background-image: url(northclare.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 30px;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            
+           
+        }
+        .box1{
+            width: 8%;
+            height: 50px;
+            background-color: cadetblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+        .box2{
+            width: 8%;
+            height: 50px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+        .box3{
+            width: 100%;
+            height: auto;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            flex-direction: column;
+            padding: 10px;
+            
+        }
+        .box4{
+            width: 70%;
+            height: auto;
+            background-color:white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 10px;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box5{
+            width: 100%;
+            height: auto;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            gap: 20px;
+        }
+        .box6{
+            width: 30%;
+            height: auto;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        .box7{
+            width: 30%;
+            height: auto;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+           }
+        .box8{
+            width: 70%;
+            height: 400px;
+            background-color: white;
+            background-image: url(Map_of_Ireland.png);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+
+           }
+        
+        .box9{
+            width: 20%;
+            height: 20px;
+            background-color: darkcyan;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border-radius: 15px;
+            font-size: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box10{
+            width: 30%;
+            height: 1000px;
+            background-color: yellow;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box11{
+            width: 100%;
+            height: 1000px;
+            background-color: powderblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 30px;
+            gap: 20px;
+        }
+        .box12{
+            width: 50%;
+            height: 150px;
+            background-color: powderblue;
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box12 h1{
+            margin: 10px;
+            padding: 0px;
+        }
+
+        .box12 p {
+            margin: 0px;
+            padding: 0px;
+            line-height: 20px;
+        }
+        .box13{
+            width: 90%;
+            height: 1000px;
+            background-color: powderblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            gap: 10px;
+        }
+        
+        .box14{
+            width: 30%;
+            height: 800px;
+            background-color:powderblue;
+            
+            
+            
+            
+
+        }
+        .box15{
+            width: 30%;
+            height: 800px;
+            background-color: powderblue;
+            padding: 10px;
+        }
+        .box16{
+            width: 30%;
+            height: 800px;
+            background-color: powderblue;
+            padding: 10px;
+        }
+        .box17{
+            width: 100%;
+            height: 400px;
+            background-color:purple;
+            background-image: url(northclarekayaking1.jpeg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat
+        }
+        .box18{
+            width: 95%;
+            height: 300px;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box19{
+            width: 100%;
+            height: 400px;
+            background-color:green;
+            background-image: url(northclarekayaking2.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box20{
+            width: 95%;
+            height: 300px;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box21{
+            width: 100%;
+            height: 400px;
+            background-color: greenyellow;
+            background-image: url(northclarekayaking3.jpeg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box22{
+            width: 95%;
+            height: 300px;
+            background-color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-direction: column;
+            padding: 10px;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box23{
+            width: 90%;
+            height: 20px;
+            background-color: darkcyan;
+            border-radius: 5px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+
+        }
+        .box24{
+             width: 90%;
+            height: 20px;
+            background-color: darkgrey;
+            border-radius: 5px;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+        .box25{
+            width: 100%;
+            height: 500px;
+            background-color: beige;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+            
+        }
+        .box26{
+            width: 30%;
+            height: 400px;
+            background-color: aquamarine;
+            background-image: url(scorpio.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+             
+        }
+        .box27{
+            width: 50%;
+            height: 360px;
+            background-color: rgb(251, 243, 138);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            flex-direction: column;
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', '
+            Lucida Sans Unicode', Geneva, Verdana, sans-serif;  
+            
+            
+        }
+        .box28{
+            width: 30%;
+            height: 400px;
+            background-color: orange;
+            background-image: url(paddling.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box29{
+            width: 20%;
+            height: 25px;
+            background-color: darkcyan;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            padding: 5px;
+            font-size: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+        .box30{
+            width: 100%;
+            height: 450px;
+            background-color: red;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+
+
+        }
+        .box31{
+            width: 100%;
+            height: 450px;
+            background-color: aqua;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box32{
+            width: 50%;
+            height: 70px;
+            background-color: yellowgreen;
+        }
+        .box33{
+            width: 50%;
+            height: 100px;
+            background-color: gold;
+        }
+        .box34{
+            width: 50%;
+            height: 300px;
+            background-color: powderblue;
+        }
+        
+        .box35{
+            width: 50%;
+            height: auto;
+            font-size: 16px;
+            line-height: 30px;
+            
+        }
+        .box36{
+            width: auto;
+            height: 250px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        .box37{
+            width: 20%;
+            height: 70px;
+            background-color: blue;
+            background-image: url(images/Capture.PNG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        
+        .box38{
+            width: 20%;
+            height: 100px;
+            background-color: green;
+            background-image:url(images/capture2.PNG) ;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box39{
+            width: 20%;
+            height: 70px;
+            background-color: brown;
+            background-image:url(images/Capture3.PNG) ;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box40{
+            width: 20%;
+            height: 70px;
+            background-color: yellow;
+            background-image: url(images/Capture4.PNG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box41{
+            width: 20%;
+            height: 70px;
+            background-color: orange;
+            background-image: url(images/Capture5.PNG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box42{
+            width: 20%;
+            height: 100px;
+            background-color: gray;
+            background-image: url(images/Capture6.PNG);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box43{
+            width: auto;
+            height: 320px;
+            background-color: aquamarine;
+            background-image: url(mountain2.png);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 10px;
+            font-size: 50px;
+            color: white;
+        }
+        .box44{
+            width: auto;
+            height: 900px;
+            background-color:black;
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-end;
+            flex-direction: column;
+            padding: 20px;
+
+        }
+        .box45{
+            width: 80%;
+            height: 60px;
+            background-color:black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            padding: 10px;
+            color: darkcyan;
+        }
+        .box46{
+            width: 90%;
+            height: 250px;
+            background-color:black;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 20px;
+            gap: 10px;
+        }
+        .box47{
+            width: 10%;
+            height: 200px;
+            background-color:black;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 5px;
+            flex-direction: column;
+        }
+        .box48{
+            width: 10%;
+            height: 200px;
+            background-color:black;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 5px;
+            flex-direction: column;
+            
+        }
+        .box49{
+            width: 10%;
+            height: 200px;
+            background-color:black;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 5px;
+            flex-direction: column;
+            
+            
+        
+        }
+        .box50{
+            width: 90%;
+            height: 700PX;
+            background-color:black;
+            display: flex;
+            align-items:flex-end;
+            justify-content: flex-start;
+            flex-direction: column;
+            margin-top: ;
+            padding: 15px;
+            
+        }
+        .box51{
+            width: 40%;
+            height: 100px;
+            background-color:black;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 5px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 10px;
+        }
+        
+        
+        .box52{
+            width: 30%;
+            height: 30px;
+            background-color: darkcyan;
+            display: flex;
+            align-self: flex-end;
+            justify-self: flex-end;
+            border-radius: 5px;
+            font-size: 15px;
+            padding: 5px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box53{
+            width: 70%;
+            height: 270px;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+            
+        }
+        .box54{
+            width: 25%;
+            height: 150px;
+            background-color: black;
+            background-image: url(images/logo.png);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .box55{
+            width: 30%;
+            height: 100px;
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+
+        }
+        .box56{
+            width: 30%;
+            height: 100px;
+            background-color: black;
+            display: flex;
+            align-self: flex-start;
+            justify-self: flex-start;
+            margin-top: 100px;
+            padding: 3px;
+            font-size: 15px;
+            color: white;
+        }
+        .box57{
+            width: 30%;
+            height: 100px;
+            background-color: black;
+            display: flex;
+            align-self: flex-start;
+            justify-self: flex-start;
+            align-items: flex-end;
+            justify-content: flex-start;
+        }
+        .darkyc{
+            color: darkcyan;
+        }
+        .white{
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>
+            Sea Kayaking<br>
+            Adventures in the heart<br>of the Wild Atlantic Way
+        </h1>
+      
+        <p class="box35">
+            Explore the County Clare coastline on a guided sea kayaking tour from Doolin,
+             just minutes from the Cliffs of Moher. We provide all equipment, 
+             experienced local guides, 
+             and stable Necky kayaks — no previous kayaking experience needed.
+
+            Paddle along the Wild Atlantic Way,
+            discover sea caves, 
+            hidden coastline, and sheltered lakes, 
+            and experience Clare from a completely different perspective.
+        </p>
+
+            <div class="box9"><h4 class="white"> BOOK YOUR ADVENTURE TODAY!</h4></div>
+        
+    </div>
+    <div class="box3">
+        <div class="box4"><h1>It's a big world, go out<br>and explore</h1></div>
+        <div class="box5">
+            <div class="box6">
+            <b>Top of the line equipment</b>
+                <br>We provide all equipment that is needed for the tour including boots,
+                wetsuits, paddling jackets and expedition NEW KAYAKS: 
+                Top of the line P&H Kayaks plus all new gear to go with it!
+
+
+               Safety First
+               Before every tour we spend 15-20 minutes going over safety protocols and 
+               paddle strokes. 
+               All of our guides are trained in kayak rescue, CPR/first aid,
+               and carry all the necessary safety equipment on their kayaks.
+
+            <p>
+               <b>Family & Team Building</b>
+               <br>Our tours are a great way for families and teams to have a great day out and bond.
+               We can put together packages for team building, stags, 
+               hens and family groups.
+            </p>
+
+            </div>
+            <div class="box7">
+                <b>Safety First</b>
+                 <br>Before every tour we spend 15-20 minutes going over safety protocols and
+                paddle strokes.
+                All of our guides are trained in kayak rescue, CPR/first aid, 
+                and carry all the necessary safety equipment on their kayaks.
+                <p>
+                  <b>Adventure</b>
+                   <br><br>Sea Kayaking in the west of Ireland is a great way to learn 
+                  about our history and wildlife.
+                  Being in the ocean is an awe aspiring and humbling experience.
+                </p>
+            </div>
+            <div class="box8"></div>
+        </div>
+    </div>
+    <div class="box11">
+        <div class="box12">
+            <h1><b>Our Kayak Tours</b></h1>
+            <p>Please call to inquire what the status of<br> available 
+            tours are as the weather conditions<br> can affect what tours are available.</p>
+        </div>
+        <div class="box13">
+            <div class="box14">
+                <div class="box17"></div>
+                <div class="box18">
+                    <b>Wild Burren – Ballyvaughan/Galway Bay</b><br>
+                   By far our most popular tour – we spend our time on the water around 
+                   the quaint village of Ballyvaughan, with clear views into Galway City,
+                   and in the shadow of the limestone mountains of the Burren – 
+                   this tour is an unforgettable experience!<br><br>
+                   <div class="box23"><h3 class="white">LEARN MORE</h3></div>
+                </div>
+            </div>
+            <div class="box15">
+                <div class="box19"></div>
+                <div class="box20">
+                    <b>Liscannor Bay Tour</b><br>
+                    Our tour of Liscannor Bay explores the coastline along this spectacular stretch 
+                    of Clare! Our tour starts in Liscannor at the pier, 
+                    with spectacular panoramic views
+                    of Lahinch and the south coastline of Clare.<br><br><br>
+                    <div class="box24"><h3 class="white">NOT AVAILABLE</h3></div>
+                </div>
+            </div>
+            <div class="box16">
+                <div class="box21"></div>
+                <div class="box22">
+                    <b>Enchanted Lake & River – Inchiquin Lake</b><br>
+                    Inchiquin Lake is a magnificent lake nested in the lush,
+                    Irish countryside and on the edge of the Burren. 
+                    The Lake provides us with a beautiful, 
+                    scenic spot to observe all the wild life that thrive in the 
+                    surrounding areas.<br><br>
+                    <div class="box24"><h3 class="white">NOT AVAILABLE</h3></div>
+                </div>
+            </div>
+        </div>
+       
+        
+    </div>
+    <div class="box25">
+        <div class="box26"></div>
+        <div class="box27">
+            The Wild Atlantic <br>Way is where<br> memories are made.
+        </div>
+        <div class="box28"></div>
+    </div>
+    <div class="box43">
+        SMILES GUARANTEED<br><br>
+        <div class="box29">BOOK YOUR ADVENTURE TODAY!</div>
+    </div>
+    <div class="box36">
+    
+        <div class="box37"></div>
+        <div class="box38"></div>
+        <div class="box39"></div>
+        <div class="box40"></div>
+        <div class="box41"></div> 
+        <div class="box42"></div>
+    </div>
+    <div class="box44">
+        
+        <div class="box45"><h1>NORTHCLARE SEA KAYAKING</h1></div>
+        <div class="box46">
+            <div class="box53">
+                <div class="box54"></div>
+                <div class="box55"><h5>Doolin, Co Clare, Ireland <br>+353 (0) 85 119 5489 
+                    northclarekayaking@gmail.com</h5></div>
+            </div>
+            <div class="box47">
+                
+                <h5 class="darkyc">NAV</h5><h5 class="white">Home<br>Tours<br>About<br>FAQ<br>Contact</h5>
+            </div>
+            <div class="box48">
+                <h5 class="darkyc">DETAILS</h5><h5 class="white">Book Online<br>Burren Geopark<br>Vouchers</h5>
+            </div>
+            <div class="box49">
+                  <h5 class="darkyc">SOCIAL</h5><br><h5 class="white">Facebook<br>Instagram<br>Tripadvisor</h5>
+            </div>
+        </div>
+        <div class="box50">
+            
+            <div class="box56">© north clare sea kayaking -All rights reserved.
+                <br>built  By Junper</div>
+            
+            <div class="box51">Privacy Policy    Terms and Conditions
+                <div class="box52">🗓 BOOK NOW</div>
+                
+            </div>
+            
+           
+        </div>
+        
+        
+        </div>
+    </div>
+   
+    
+ 
+        
+   
+    
+</body>
+</html>
